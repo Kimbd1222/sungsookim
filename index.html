@@ -1,391 +1,108 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>🌊 Home | Sungsoo Kim</title>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@300;400;600;700&display=swap" rel="stylesheet">
-
-<style>
-:root {
-  --bg: #0b0b0b;
-  --text: #93c5fd;
-  --accent: #1d4ed8;
-  --sub: #94a3b8;
-  --border: #1f2937;
-  --card: #111827;
-}
-
-body.light {
-  --bg: #ffffff;
-  --text: #0a2540;
-  --accent: #1e40af;
-  --sub: #44556c;
-  --border: #d7e3f4;
-  --card: #f8fafc;
-}
-
-* {
-  box-sizing: border-box;
-  font-family: "Source Serif 4", Georgia, serif;
-}
-
-body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--text);
-  line-height: 1.7;
-}
-
-.topbar {
-  position: sticky;
-  top: 0;
-  z-index: 20;
-  background: var(--bg);
-  border-bottom: 1px solid var(--border);
-}
-
-.nav {
-  max-width: 900px;
-  margin: auto;
-  padding: 16px 20px;
-  display: flex;
-  justify-content: space-between;
-  gap: 18px;
-  align-items: center;
-}
-
-.brand {
-  font-weight: 700;
-  font-size: 18px;
-  color: var(--text);
-  text-decoration: none;
-}
-
-.links {
-  display: flex;
-  gap: 16px;
-  flex-wrap: wrap;
-}
-
-.links a {
-  color: var(--sub);
-  text-decoration: none;
-  font-size: 14px;
-}
-
-.links a:hover,
-.links a.active {
-  color: var(--text);
-  text-decoration: underline;
-}
-
-section, main {
-  max-width: 900px;
-  margin: auto;
-  padding: 56px 20px;
-}
-
-.hero {
-  padding-top: 70px;
-  text-align: left;
-}
-
-.profile-img {
-  width: 185px;
-  height: calc(185px * 1.618);
-  object-fit: cover;
-  object-position: center 14%;
-  border-radius: 16px;
-  border: 1px solid var(--border);
-  background: var(--card);
-  margin-bottom: 22px;
-  display: block;
-}
-
-.profile-note {
-  margin-top: 8px;
-  font-size: 12px;
-  color: var(--sub);
-}
-
-h1 {
-  font-size: 42px;
-  margin: 0 0 8px;
-  letter-spacing: -0.03em;
-}
-
-h2 {
-  border-bottom: 1px solid var(--border);
-  padding-bottom: 6px;
-  margin-top: 0;
-  margin-bottom: 18px;
-}
-
-h3 {
-  margin-top: 0;
-  margin-bottom: 8px;
-}
-
-p, li {
-  color: var(--sub);
-  font-size: 15px;
-}
-
-ul {
-  padding-left: 18px;
-}
-
-a {
-  color: inherit;
-  text-decoration: none;
-}
-
-main a:hover, section a:hover {
-  text-decoration: underline;
-}
-
-strong {
-  color: var(--text);
-}
-
-.card {
-  border: 1px solid var(--border);
-  background: var(--card);
-  border-radius: 12px;
-  padding: 18px;
-  margin-top: 15px;
-}
-
-.toggle {
-  position: fixed;
-  top: 18px;
-  right: 20px;
-  border: 1px solid var(--text);
-  background: var(--bg);
-  color: var(--text);
-  padding: 6px 14px;
-  border-radius: 20px;
-  cursor: pointer;
-  z-index: 30;
-}
-
-.cv-btn, .pill {
-  display: inline-block;
-  margin-top: 15px;
-  margin-right: 8px;
-  padding: 8px 18px;
-  border: 1px solid var(--text);
-  border-radius: 20px;
-  color: var(--text);
-  text-decoration: none;
-}
-
-.cv-btn:hover, .pill:hover {
-  background: var(--text);
-  color: var(--bg);
-  border-color: var(--text);
-  text-decoration: none;
-}
-
-.news{
-  list-style:none;
-  padding-left:0;
-}
-
-.news li{
-  display:grid;
-  grid-template-columns:110px 1fr;
-  gap:10px;
-
-  align-items:start;
-  margin-bottom:18px;
-}
-
-.date{
-  color:var(--text);
-  font-weight:700;
-
-  white-space:nowrap;
-}
-
-.pub {
-  margin-bottom: 24px;
-}
-
-.pub-number {
-  color: var(--text);
-  font-weight: 600;
-}
-
-.note {
-  font-size: 14px;
-}
-
-footer {
-  text-align: center;
-  padding: 38px 20px;
-  font-size: 14px;
-  color: var(--sub);
-  border-top: 1px solid var(--border);
-  max-width: 900px;
-  margin: auto;
-}
-
-@media (max-width: 700px) {
-  .nav {
-    display: block;
-  }
-  .links {
-    margin-top: 10px;
-  }
-  h1 {
-    font-size: 34px;
-  }
-  section, main {
-    padding: 40px 18px;
-  }
-  .toggle {
-    position: static;
-    margin: 18px;
-  }
-  .profile-img {
-    width: 170px;
-    height: 210px;
-  }
-}
-</style>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sungsoo Kim</title>
+<meta name="description" content="Sungsoo Kim, theoretical high-energy physics. Introduction, papers and CV.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌊</text></svg>">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
 </head>
 <body>
-<button class="toggle" onclick="toggleMode()">Light / Dark</button>
 
-<header class="topbar">
-  <div class="nav">
-    <a class="brand" href="index.html">Sungsoo Kim</a>
-    <div class="links">
-      <a href="index.html" class="active">Home</a>
-      <a href="research.html">Research</a>
-      <a href="publications.html">Publications</a>
-      <a href="projects.html">Projects</a>
-      <a href="cv.html">CV</a>
-      <a href="contact.html">Contact</a>
-    </div>
+<button id="theme" type="button">Light / Dark</button>
+
+<header>
+  <img src="assets/img/profile.jpg" width="347" height="520" alt="Portrait of Sungsoo Kim">
+  <div>
+    <h1>Sungsoo Kim</h1>
+    <p class="email"><a href="mailto:sooo4017@snu.ac.kr">sooo4017@snu.ac.kr</a></p>
+    <p>I am a researcher in theoretical high-energy physics. I develop the algebraic, geometric, and combinatorial theory of the Magnusian, the logarithm of the <span class="nb">time-evolution</span> operator. I also study its applications, especially to scattering.</p>
+    <p class="links">
+      <a href="assets/files/CV.pdf">CV</a>
+      <a href="https://inspirehep.net/authors/2875140">INSPIRE</a>
+      <a href="https://scholar.google.com/citations?user=qQhCxrcAAAAJ&amp;hl=en">Google Scholar</a>
+      <a href="https://github.com/Kimbd1222">GitHub</a>
+      <a href="https://www.linkedin.com/in/sung-soo-kim-12126527b">LinkedIn</a>
+    </p>
   </div>
 </header>
 
+<main>
+  <!-- To add a paper, copy one <li> block to the top of the Papers list. -->
+  <section>
+    <h2>Papers</h2>
+    <ul>
+      <li>
+        <a href="https://arxiv.org/abs/2610.31345">Unitarity methods for Magnus amplitudes</a>
+        <p>Jung-Wook&nbsp;Kim<sup>†</sup>, <strong>Sungsoo&nbsp;Kim</strong><sup>†</sup>, Jian-Rong&nbsp;Li<sup>†</sup></p>
+        <p>arXiv:2610.31345 (2026)</p>
+      </li>
+      <li>
+        <a href="https://arxiv.org/abs/2609.33587">A Hopf Algebraic Theory of the Quantum Magnusian</a>
+        <p>Li&nbsp;Guo<sup>†</sup>, Joon-Hwi&nbsp;Kim<sup>†</sup>, Jung-Wook&nbsp;Kim<sup>†</sup>, <strong>Sungsoo&nbsp;Kim</strong><sup>†</sup>, Sangmin&nbsp;Lee<sup>†</sup>, Jian-Rong&nbsp;Li<sup>†</sup></p>
+        <p>arXiv:2609.33587 (2026)</p>
+      </li>
+      <li>
+        <a href="https://arxiv.org/abs/2605.25473">The Diagrammar of Quantum Magnusian</a>
+        <p>Li&nbsp;Guo<sup>†</sup>, Joon-Hwi&nbsp;Kim<sup>†</sup>, Jung-Wook&nbsp;Kim<sup>†</sup>, <strong>Sungsoo&nbsp;Kim</strong><sup>†</sup>, Sangmin&nbsp;Lee<sup>†</sup>, Jian-Rong&nbsp;Li<sup>†</sup></p>
+        <p><a href="https://doi.org/10.1007/JHEP11(2026)101">JHEP 11 (2026) 101</a>, <a href="https://github.com/KIAS-Amplitudes/Quantum-Magnusian">Mathematica code</a></p>
+      </li>
+      <li>
+        <a href="https://arxiv.org/abs/2604.26544">On the integrability of root-Kerr probe dynamics</a>
+        <p><strong>Sungsoo&nbsp;Kim</strong><sup>†</sup>, Sangmin&nbsp;Lee<sup>†</sup></p>
+        <p><a href="https://doi.org/10.1007/JHEP10(2026)065">JHEP 10 (2026) 065</a></p>
+      </li>
+      <li>
+        <a href="https://arxiv.org/abs/2509.01922">Classical eikonal in relativistic scattering</a>
+        <p><strong>Sungsoo&nbsp;Kim</strong><sup>†</sup>, Hojin&nbsp;Lee<sup>†</sup>, Sangmin&nbsp;Lee<sup>†</sup></p>
+        <p><a href="https://doi.org/10.1007/JHEP11(2025)032">JHEP 11 (2025) 032</a></p>
+      </li>
+      <li>
+        <a href="https://arxiv.org/abs/2410.22988">Classical Eikonal from Magnus Expansion</a>
+        <p>Joon-Hwi&nbsp;Kim<sup>†</sup>, Jung-Wook&nbsp;Kim<sup>†</sup>, <strong>Sungsoo&nbsp;Kim</strong><sup>†</sup>, Sangmin&nbsp;Lee<sup>†</sup></p>
+        <p><a href="https://doi.org/10.1007/JHEP01(2025)111">JHEP 01 (2025) 111</a></p>
+        <p>Algorithm shared on Wolfram Community at the invitation of the Wolfram team</p>
+      </li>
+    </ul>
+    <p class="note"><sup>†</sup> Co-first authors</p>
+  </section>
+  <section>
+    <h2>Research</h2>
+    <ul>
+      <li>
+        Theoretical High Energy Physics Group
+        <p>2024–present, with Sangmin Lee</p>
+      </li>
+      <li>
+        CERN Summer Student Programme, LHCb experiment
+        <p>2023, <a href="https://cds.cern.ch/record/2871614">project paper</a></p>
+      </li>
+    </ul>
+  </section>
+  <section>
+    <h2>Education</h2>
+    <ul>
+      <li>
+        B.S. in Physics, Seoul National University
+        <p>2019–2026, Summa Cum Laude</p>
+        <p>Valedictorian of the February 2026 class, 2nd among all 2026 graduates</p>
+      </li>
+    </ul>
+  </section>
+  <section>
+    <h2>Awards</h2>
+    <ul>
+      <li>
+        Presidential Science Scholarship
+        <p>2021–2026, one of 20 students selected nationwide in physics</p>
+      </li>
+    </ul>
+  </section>
+</main>
 
-<section class="hero">
-  <img class="profile-img" src="assets/img/profile.jpg" alt="Sungsoo Kim profile photo"
-       onerror="this.style.display='none'; document.getElementById('profile-missing').style.display='block';">
-
-  <p id="profile-missing" class="profile-note" style="display:none;">Add profile.jpg to assets/img/</p>
-
-  <h1>Sungsoo Kim</h1>
-  <p><strong>Researcher in theoretical high-energy physics</strong></p>
-  <p>sooo4017@snu.ac.kr</p>
-
-  <a class="cv-btn" href="assets/files/CV.pdf" target="_blank">Download CV</a>
-  <a class="cv-btn" href="https://inspirehep.net/authors/2875140" target="_blank">INSPIRE-HEP</a>
-  <a class="cv-btn" href="https://scholar.google.com/citations?user=qQhCxrcAAAAJ&hl=en" target="_blank">Google Scholar</a>
-  <a class="cv-btn" href="https://github.com/Kimbd1222" target="_blank">GitHub</a>
-  <a class="cv-btn" href="https://www.linkedin.com/in/sung-soo-kim-12126527b" target="_blank">LinkedIn</a>
-</section>
-
-<section>
-  <h2>About</h2>
- <p>
-My research interests lie broadly in <strong>scattering amplitudes</strong>,
-<strong>particle physics</strong>, and mathematical structures underlying perturbative dynamics.
-A substantial part of my recent work was devoted to developing the mathematical foundations of what later became the Magnusian framework.
-This included extending generalized Murua-type formulas, studying rooted and non-rooted graph structures, and formulating diagrammatic rules for perturbative time evolution.
-These structures first appeared in my work on classical and relativistic scattering through the language of the eikonal, but the underlying viewpoint is more general: finite evolution can be organized through transformation generators rather than only through scalar eikonal phases.
-Having completed this foundational direction, I am now interested in broader questions in scattering amplitudes, particle physics, and mathematical physics.
-</p>
-</section>
-
-<section>
-  <h2>News</h2>
-  <ul class="news">
-
-<li>
-<span class="date">May 2026</span>
-<span>
-<em>The Diagrammar of Quantum Magnusian</em> appeared on arXiv.
-</span>
-</li>
-
-<li>
-<span class="date">Apr 2026</span>
-<span>
-<em>On the integrability of root-Kerr probe dynamics</em>
-appeared on arXiv.
-</span>
-</li>
-
-<li>
-<span class="date">Feb 2026</span>
-<span>
-Graduated from Seoul National University, ranking first among
-February 2026 graduates in the Department of Physics and Astronomy.
-</span>
-</li>
-
-<li>
-<span class="date">Nov 2025</span>
-<span>
-<em>Classical eikonal in relativistic scattering</em>
-was published in JHEP.
-</span>
-</li>
-
-</ul>
-</section>
-
-<section>
-  <h2>Selected Publications</h2>
-
-  <p>
-    <strong>
-      <a href="https://arxiv.org/abs/2605.25473" target="_blank">
-        The Diagrammar of Quantum Magnusian
-      </a>
-    </strong><br/>
-    L. Guo*, J. H. Kim*, J. W. Kim*, S. S. Kim*, S. M. Lee*, J. R. Li*<br/>
-    <em>arXiv:2605.25473 [hep-th]</em>
-  </p>
-
-  <p>
-    <strong>
-      <a href="https://doi.org/10.1007/JHEP01(2025)111" target="_blank">
-        Classical Eikonal from Magnus Expansion
-      </a>
-    </strong><br/>
-    J. H. Kim*, J. W. Kim*, S. S. Kim*, S. M. Lee*<br/>
-    <em>JHEP 01 (2025) 111</em>
-  </p>
-
-  <a class="pill" href="publications.html">All Publications</a>
-</section>
-
-
-<footer id="last-updated">
-© 2026 Sungsoo Kim
-</footer>
-
-<script src="assets/js/date.js"></script><script>
-function toggleMode() {
-  document.body.classList.toggle("light");
-  localStorage.setItem("mode",
-    document.body.classList.contains("light") ? "light" : "dark");
-}
-if (localStorage.getItem("mode") === "light") {
-  document.body.classList.add("light");
-}
-</script>
+<footer>Last updated: December 31, 2026</footer>
 
 </body>
 </html>
