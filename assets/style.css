@@ -30,15 +30,18 @@
   --edge: #94a3b8;
 }
 
+/* Proportions follow the golden ratio: photo 1 : 1.618, photo to text 1 : 1.618^3. */
+:root { --photo: 10rem; }
+
 * { box-sizing: border-box; }
 
 body {
-  max-width: 46rem;
+  max-width: calc(var(--photo) * 5.472 + 3rem); /* photo + gap + text */
   margin: 0 auto;
   padding: 2rem 1.5rem 6rem;
   background: var(--paper);
   color: var(--text);
-  font: 1.125rem/1.55 "Source Serif 4", Georgia, serif;
+  font: 1.125rem/1.618 "Source Serif 4", Georgia, serif;
   -webkit-text-size-adjust: 100%;
 }
 
@@ -63,13 +66,19 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ink); outline-o
 
 header {
   display: grid;
-  grid-template-columns: 11rem 1fr;
-  gap: 2.5rem;
+  grid-template-columns: var(--photo) 1fr;
+  gap: calc(var(--photo) * 0.236);
   align-items: start;
 }
-img { width: 100%; height: auto; border-radius: 16px; }
-h1 { font-size: 2.625rem; letter-spacing: -0.03em; }
-.nb { white-space: nowrap; }
+img {
+  width: var(--photo);
+  height: auto;
+  aspect-ratio: 1 / 1.618;
+  object-fit: cover;
+  object-position: center 14%;
+  border-radius: 16px;
+}
+h1 { font-size: 2.618rem; letter-spacing: -0.03em; }
 .email { margin: 0.35rem 0 1rem; font-size: 1rem; }
 .email a { color: var(--text); }
 .email a:hover { color: var(--ink); }
@@ -84,12 +93,12 @@ h1 { font-size: 2.625rem; letter-spacing: -0.03em; }
 
 .note { color: var(--text); font-size: 1rem; margin-top: 1.4rem; }
 
-section { margin-top: 3rem; }
+section { margin-top: 2.618rem; }
 h2 {
   margin-bottom: 1rem;
   padding-bottom: 0.4rem;
   border-bottom: 1px solid var(--rule);
-  font-size: 1.5rem;
+  font-size: 1.618rem;
 }
 ul { list-style: none; padding-left: 0; }
 li + li { margin-top: 1.4rem; }
@@ -100,9 +109,9 @@ sup { font-size: 0.75em; line-height: 0; vertical-align: 0.4em; }
 footer { margin-top: 4rem; font-size: 0.9375rem; }
 
 @media (max-width: 38rem) {
+  :root { --photo: 8.5rem; }
   body { padding: 1.5rem 1.25rem 4rem; font-size: 1.0625rem; }
   #theme { margin-bottom: 1rem; }
   header { grid-template-columns: 1fr; gap: 1.5rem; }
-  img { width: 8.5rem; }
   h1 { font-size: 2.125rem; }
 }
